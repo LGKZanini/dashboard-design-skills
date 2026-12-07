@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 162" width="1020" height="162" role="img" aria-label="Dashboard Design Skill X to Y to Z workflow with Impeccable Design in Stage Z">
+  <defs>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B" />
+    </marker>
+  </defs>
+
+  <rect width="1020" height="162" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+
+  <rect x="20" y="38" width="124" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="82" y="76" text-anchor="middle" fill="#0F172A" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600">User Prompt</text>
+  <text x="82" y="98" text-anchor="middle" fill="#64748B" font-family="Inter, -apple-system, sans-serif" font-size="12">AI Agent</text>
+
+  <line x1="144" y1="81" x2="174" y2="81" stroke="#64748B" stroke-width="1.5" marker-end="url(#wf-arrow)" />
+
+  <rect x="178" y="38" width="128" height="86" rx="10" fill="#0F172A" />
+  <text x="242" y="75" text-anchor="middle" fill="#FFFFFF" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Design Skill</text>
+  <text x="242" y="97" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">dashboard-design</text>
+
+  <line x1="306" y1="81" x2="336" y2="81" stroke="#64748B" stroke-width="1.5" marker-end="url(#wf-arrow)" />
+
+  <rect x="340" y="22" width="186" height="118" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <rect x="340" y="22" width="186" height="32" rx="10" fill="#0EA5E9" />
+  <rect x="340" y="44" width="186" height="10" fill="#0EA5E9" />
+  <text x="433" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Stage X · Domain</text>
+  <text x="433" y="84" text-anchor="middle" fill="#0F172A" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600">DOMAIN.md Context</text>
+  <text x="433" y="108" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">KPIs · locale · tables</text>
+
+  <line x1="526" y1="81" x2="556" y2="81" stroke="#64748B" stroke-width="1.5" marker-end="url(#wf-arrow)" />
+
+  <rect x="560" y="22" width="186" height="118" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <rect x="560" y="22" width="186" height="32" rx="10" fill="#10B981" />
+  <rect x="560" y="44" width="186" height="10" fill="#10B981" />
+  <text x="653" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Stage Y · Data</text>
+  <text x="653" y="84" text-anchor="middle" fill="#0F172A" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600">Full Row Grounding</text>
+  <text x="653" y="108" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">100% rows · JS totals</text>
+
+  <line x1="746" y1="81" x2="776" y2="81" stroke="#64748B" stroke-width="1.5" marker-end="url(#wf-arrow)" />
+
+  <rect x="780" y="22" width="220" height="118" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <rect x="780" y="22" width="220" height="32" rx="10" fill="#141207" />
+  <rect x="780" y="44" width="220" height="10" fill="#141207" />
+  <g transform="translate(806 29) scale(0.56)">
+    <path d="M7 1 L18 1 L8 31 L7 31 Q1 31 1 25 L1 7 Q1 1 7 1 Z" fill="#FFFFFF"/>
+    <path d="M22 1 L25 1 Q31 1 31 7 L31 25 Q31 31 25 31 L12 31 Z" fill="#FFB900"/>
+  </g>
+  <text x="902" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Stage Z · Design</text>
+  <text x="890" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600">Interactive Canvas UI</text>
+  <text x="890" y="103" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">DESIGN.md · assets/*.svg</text>
+  <text x="890" y="124" text-anchor="middle" fill="#B45309" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600">Impeccable Craft Floor</text>
+</svg>
